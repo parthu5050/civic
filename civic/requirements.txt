@@ -1,0 +1,7 @@
+transformers
+accelerate
+torchvision
+qwen-vl-utils==0.0.8
+Pillow
+sentence-transformers[image]
+gradio==6.32.0
